@@ -6,6 +6,6 @@ As Science Department Coordinator, I analyzed academic results and presented gra
 
 ## Selected projects
 
-- [Eclipse Lab](https://github.com/Andrew-Vargas-312/ML-Eclipse-Prediction) — I use a classifier to identify eclipse dates and a geometric model to calculate the path of the Moon’s shadow. [Open the integrated notebook](https://github.com/Andrew-Vargas-312/ML-Eclipse-Prediction/blob/main/Notebooks/Step7_Eclipse_Lab_Integrated.ipynb).
-- [LiftLog](https://andrew-vargas-312.github.io/Lift-Log-App/) — A browser-based workout tracker with weekly summaries, personal records and JSON backups. [View the JavaScript](https://github.com/Andrew-Vargas-312/Lift-Log-App/blob/main/app.js).
-- [SpaceX launch analysis](https://github.com/Andrew-Vargas-312/IBM-Final_Project) — My IBM Data Science course project, including SQLite queries, exploratory analysis and classification.
+1. [Eclipse Lab](https://github.com/Andrew-Vargas-312/ML-Eclipse-Prediction) — I use a classifier to identify eclipse dates and a geometric model to calculate the path of the Moon’s shadow. [Open the integrated notebook](https://github.com/Andrew-Vargas-312/ML-Eclipse-Prediction/blob/main/Notebooks/Step7_Eclipse_Lab_Integrated.ipynb).
+2. [LiftLog](https://andrew-vargas-312.github.io/Lift-Log-App/) — A browser-based workout tracker with weekly summaries, personal records and JSON backups. [View the JavaScript](https://github.com/Andrew-Vargas-312/Lift-Log-App/blob/main/app.js).
+3, [SpaceX launch analysis](https://github.com/Andrew-Vargas-312/IBM-Final_Project) — My IBM Data Science course project, including SQLite queries, exploratory analysis and classification.
